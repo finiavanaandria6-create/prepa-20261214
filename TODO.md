@@ -46,8 +46,8 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [✔] | Dépôt Git créé et partagé avec l'enseignant | Sandaniaina Finiavana| Fait |Aucune |
-| [✔] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | Fait |Aucune |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
+| [✔] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Sandaniaina Finiavana | Fait |Aucune |
+| [✔] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |Sandaniaina Finiavana | Fait |Aucune |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
