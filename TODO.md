@@ -56,9 +56,9 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
+| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |Orima Mijoro | Fait |Aucune|
+| [ ] | Modèle conceptuel de données (MCD) dessiné |Orima Mijoro | Fait |Nom du ficher: MCD.pdf|
+| [ ] | Modèle logique de données (MLD) rédigé |Orima Mijoro | Fait |Nom du fichier: MLD.txt|
 | [✔] | Tables de référence : motos, livreurs, dépôts, zones de livraison |Sandaniaina Finiavana |Fait |Aucune |
 | [✔] | Distance en km définie par couple (dépôt de départ, zone de livraison) |Sandaniaina Finiavana| Fait |Aucune |
 | [✔] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |Sandaniaina Finiavana |Fait|Aucune |

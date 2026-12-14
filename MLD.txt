@@ -1,0 +1,81 @@
+================================================================================
+MODELE LOGIQUE DE DONNEES (MLD) - TAXI-MOTO
+================================================================================
+
+1. REPRESENTATION TEXTUELLE DU MLD (SCHEMA RELATIONNEL)
+
+  - PK : Cle primaire (Primary Key)
+  - FK. : Cle etrangere (Foreign Key)
+
+Listes des tables:
+
+DEPOT (id_depot [PK], nom)
+
+ZONE (id_zone [PK], nom)
+
+MOTO (id_moto [PK], immatriculation, modele)
+
+LIVREUR (id_livreur [PK], nom)
+
+TRAJET (id_trajet [PK], distance, FK.id_depot, FK.id_zone)
+
+TOURNEE (id_tournee [PK], date_heure_debut, date_heure_fin, recette, carburant, FK.id_trajet, FK.id_moto, FK.id_livreur)
+
+PANNE (id_panne [PK], date_heure_debut, date_heure_fin, description, FK.id_moto)
+
+
+2. DETAIL DES TABLES, ATTRIBUTS ET CONTRAINTES D'INTEGRITE
+
+Table : DEPOT
+  - id_depot          : Cle primaire (PK)
+  - nom               : Nom du depot de depart
+
+Table : ZONE
+  - id_zone           : Cle primaire (PK)
+  - nom               : Nom de la zone desservie
+
+Table : MOTO
+  - id_moto           : Cle primaire (PK)
+  - immatriculation   : Numero d'immatriculation (Unique)
+  - modele            : Modele de la moto
+
+Table : LIVREUR (ou CHAUFFEUR)
+  - id_livreur        : Cle primaire (PK)
+  - nom               : Nom complet du livreur / chauffeur
+
+Table : TRAJET
+  - id_trajet         : Cle primaire (PK)
+  - distance          : Distance du trajet (en km)
+  - FK.id_depot         : Cle etrangere (FK) -> reference DEPOT(id_depot)
+  - FK.id_zone          : Cle etrangere (FK) -> reference ZONE(id_zone)
+
+Table : TOURNEE (ou COURSE)
+  - id_tournee        : Cle primaire (PK)
+  - date_heure_debut  : Date et heure de debut de la tournee
+  - date_heure_fin    : Date et heure de fin de la tournee (NULL si en cours)
+  - recette           : Montant de la recette encaissee
+  - carburant         : Montant ou quantite de carburant consomme
+  - FK.id_trajet        : Cle etrangere (FK) -> reference TRAJET(id_trajet)
+  - FK.id_moto          : Cle etrangere (FK) -> reference MOTO(id_moto)
+  - FK.id_livreur       : Cle etrangere (FK) -> reference LIVREUR(id_livreur)
+
+Table : PANNE
+  - id_panne          : Cle primaire (PK)
+  - date_heure_debut  : Date et heure de debut de la panne
+  - date_heure_fin    : Date et heure de fin de reparation (NULL si en cours)
+  - description       : Detail ou nature de la panne
+  - FK.id_moto          : Cle etrangere (FK) -> reference MOTO(id_moto)
+
+
+3. RAPPEL DES REGLES DE PASSAGE DU MCD AU MLD
+--------------------------------------------------------------------------------
+- Les entites DEPOT, ZONE, MOTO et LIVREUR deviennent des tables independantes.
+- Les associations de type (1,n)-(1,1) et (0,n)-(1,1) se traduisent par la
+  migration de la cle primaire de l'entite mere vers la table fille en tant
+  que cle etrangere (FK.) :
+    * PARTIR_DE   -> migration de FK.id_depot dans TRAJET
+    * DESSERVIR   -> migration de FK.id_zone dans TRAJET
+    * SUIVRE      -> migration de FK.id_trajet dans TOURNEE
+    * EFFECTUER_M -> migration de FK.id_moto dans TOURNEE
+    * ASSURER     -> migration de FK.id_livreur dans TOURNEE
+    * SUBIR       -> migration de FK.id_moto dans PANNE
