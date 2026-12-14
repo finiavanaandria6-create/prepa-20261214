@@ -17,13 +17,13 @@
 |---|---|
 | Étudiant 1 : nom, prénom |ANDRIANOELISOA Sandaniaina Finiavana |
 | Étudiant 1 : numéro étudiant | 4717|
-| Étudiant 1 : user Git | |
+| Étudiant 1 : user Git |FiniavanaAndria|
 | Étudiant 2 : nom, prénom |RAKOTONDRAZAKA Orima Mijoro |
 | Étudiant 2 : numéro étudiant | 4862|
-| Étudiant 2 : user Git | |
+| Étudiant 2 : user Git |ETU004862 |
 | SGBD choisi (MySQL ou PostgreSQL) |MySQL |
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Lien du dépôt Git |https://github.com/finiavanaandria6-create/prepa-20261214.git|
+| Date de dernière mise à jour | 14/12/2026|
 
 ## Avancement global
 
@@ -45,7 +45,7 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
+| [✔] | Dépôt Git créé et partagé avec l'enseignant | Sandaniaina Finiavana| Fait |Aucune |
 | [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
 | [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
