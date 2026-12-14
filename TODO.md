@@ -32,7 +32,7 @@
 | 0. Préparation | 6/ 6 |
 | 1. Conception de la base | 5/ 8 |
 | 2. Jeu de données de test | 6 / 6 |
-| 3. Saisie des tournées | / 5 |
+| 3. Saisie des tournées | 5 / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | / 5 |
 | 6. Salaire des livreurs | / 7 |
@@ -68,7 +68,7 @@
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
 ## 2. Jeu de données de test
-
+    
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [✔] | Script `insert_data.sql` créé | Sandaniaina Finiavana | Fait | Aucune|
@@ -76,17 +76,17 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 | [✔] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Sandaniaina Finiavana | Fait | Aucune |
 | [✔] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Sandaniaina Finiavana | Fait | Aucune |
 | [✔] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Sandaniaina Finiavana | Fait | Aucune |
-| [✔] | Pannes insérées, dont une qui chevauche deux mois | Sandaniaina Finiavana | Fait | Panne du 28 novembre au 3 décembre |
+| [✔] | Pannes insérées, dont une qui chevauche deux mois | Sandaniaina Finiavana | Fait | Aucune |
 
 ## 3. Saisie des tournées
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Formulaire de saisie : date et heure de début | | À faire | |
-| [ ] | Formulaire de saisie : date et heure de fin | | À faire | |
-| [ ] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | | À faire | |
-| [ ] | Formulaire de saisie : montant du carburant | | À faire | |
-| [ ] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | | À faire | |
+| [✔] | Formulaire de saisie : date et heure de début | Sandaniaina Finiavana | Fait | Aucune |
+| [✔] | Formulaire de saisie : date et heure de fin | Sandaniaina Finiavana | Fait | Aucune |
+| [✔] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | Sandaniaina Finiavana | Fait | Aucune |
+| [✔] | Formulaire de saisie : montant du carburant | Sandaniaina Finiavana | Fait | Aucune |
+| [✔] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | Sandaniaina Finiavana | Fait | Aucune |
 
 ## 4. Requêtes : bénéfices et rentabilité
 
