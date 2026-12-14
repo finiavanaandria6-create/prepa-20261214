@@ -29,9 +29,9 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
+| 0. Préparation | 6/ 6 |
+| 1. Conception de la base | 5/ 8 |
+| 2. Jeu de données de test | 6 / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
 | 5. Pannes et disponibilité | / 5 |
@@ -71,12 +71,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [✔] | Script `insert_data.sql` créé | Sandaniaina Finiavana | Fait | Aucune|
+| [✔] | Au moins 4 motos et 4 livreurs | Sandaniaina Finiavana | Fait | Aucune |
+| [✔] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Sandaniaina Finiavana | Fait | Aucune |
+| [✔] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Sandaniaina Finiavana | Fait | Aucune |
+| [✔] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Sandaniaina Finiavana | Fait | Aucune |
+| [✔] | Pannes insérées, dont une qui chevauche deux mois | Sandaniaina Finiavana | Fait | Panne du 28 novembre au 3 décembre |
 
 ## 3. Saisie des tournées
 
