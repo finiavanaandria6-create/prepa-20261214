@@ -49,8 +49,8 @@
 | [✔] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Sandaniaina Finiavana | Fait |Aucune |
 | [✔] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |Sandaniaina Finiavana | Fait |Aucune |
 | [✔] | Connexion à la base configurée et testée |Sandaniaina Finiavana | Fait |Aucune |
-| [] | Répartition des tâches entre les deux membres du binôme | |  | |
-| [] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [✔] | Répartition des tâches entre les deux membres du binôme |Orima Mijoro | Fait | Aucune |
+| [✔] | Lecture complète du sujet et liste des questions au besoin |Orima Mijoro | Fait |Aucune |
 
 ## 1. Conception de la base de données
 
