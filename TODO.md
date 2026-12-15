@@ -72,10 +72,10 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [✔] | Script `insert_data.sql` créé | Sandaniaina Finiavana | Fait | Aucune|
-| [✔] | Au moins 4 motos et 4 livreurs | Sandaniaina Finiavana | Fait | Aucune |
-| [✔] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Sandaniaina Finiavana | Fait | Aucune |
+| [✔] | Au moins 4 motos et 4 livreurs | Orima Mijoro | Fait | Aucune |
+| [✔] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Orima Mijro | Fait | Aucune |
 | [✔] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Sandaniaina Finiavana | Fait | Aucune |
-| [✔] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Sandaniaina Finiavana | Fait | Aucune |
+| [✔] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Orima Mijro | Fait | Aucune |
 | [✔] | Pannes insérées, dont une qui chevauche deux mois | Sandaniaina Finiavana | Fait | Aucune |
 
 ## 3. Saisie des tournées
@@ -84,8 +84,8 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 |---|---|---|---|---|
 | [✔] | Formulaire de saisie : date et heure de début | Sandaniaina Finiavana | Fait | Aucune |
 | [✔] | Formulaire de saisie : date et heure de fin | Sandaniaina Finiavana | Fait | Aucune |
-| [✔] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | Sandaniaina Finiavana | Fait | Aucune |
-| [✔] | Formulaire de saisie : montant du carburant | Sandaniaina Finiavana | Fait | Aucune |
+| [✔] | Formulaire de saisie : montant de la recette (frais de livraison encaissés) | Orima Mijoro | Fait | Aucune |
+| [✔] | Formulaire de saisie : montant du carburant | Orima Mijoro | Fait | Aucune |
 | [✔] | Contrôle : un livreur ne change pas de moto en cours de tournée, et la fin est postérieure au début | Sandaniaina Finiavana | Fait | Aucune |
 
 ## 4. Requêtes : bénéfices et rentabilité

@@ -36,14 +36,13 @@ class TourneModel
         return $this->db->query($sql)->fetchAll();
     }
 
-    public function motoChangePendantTournee(int $livreurId, int $motoId, string $debut, string $fin): bool
+    public function livrerurMotoChangePendantTournee(int $livreurId, int $motoId, string $debut, string $fin): bool
     {
         $sql = 'SELECT COUNT(*) FROM tournee
                 WHERE livreur_id = :livreur_id
                   AND moto_id <> :moto_id
                   AND date_heure_debut < :fin
                   AND date_heure_fin > :debut';
-
         $statement = $this->db->prepare($sql);
         $statement->execute([
             'livreur_id' => $livreurId,
@@ -51,10 +50,8 @@ class TourneModel
             'debut' => $debut,
             'fin' => $fin,
         ]);
-
         return $statement->fetchColumn() > 0;
     }
-
     public function insert(array $data): bool
     {
         $sql = 'INSERT INTO tournee

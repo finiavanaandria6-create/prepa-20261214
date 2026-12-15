@@ -9,7 +9,6 @@ class TourneController
     public function form(): void
     {
         $model = new TourneModel(Flight::db());
-
         Flight::render('form', [
             'motos' => $model->getMotos(),
             'livreurs' => $model->getLivreurs(),
@@ -23,9 +22,8 @@ class TourneController
     public function store(): void
     {
         $model = new TourneModel(Flight::db());
-        $old = $_POST;
+        $old = Flight::request()->data;
         $errors = [];
-
         $debut = trim((string) ($old['date_heure_debut'] ?? ''));
         $fin = trim((string) ($old['date_heure_fin'] ?? ''));
         $recette = (string) ($old['recette'] ?? '');
@@ -59,15 +57,14 @@ class TourneController
             $errors[] = 'Choisissez un dépôt et une zone de livraison.';
         }
 
-        if (empty($errors)) {
-            $debutSql = str_replace('T', ' ', $debut);
-            $finSql = str_replace('T', ' ', $fin);
-
-            if ($model->motoChangePendantTournee($livreurId, $motoId, $debutSql, $finSql)) {
-                $errors[] = 'Ce livreur utilise déjà une autre moto pendant cette période.';
-            }
+        if (empty($errors) && $model->livrerurMotoChangePendantTournee(
+            $livreurId,
+            $motoId,
+            str_replace('T', ' ', $debut),
+            str_replace('T', ' ', $fin)
+        )) {
+            $errors[] = 'Ce livreur utilise déjà une autre moto pendant cette période.';
         }
-
         $success = null;
         if (empty($errors)) {
             $model->insert([

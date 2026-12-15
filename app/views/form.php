@@ -1,9 +1,8 @@
 <?php ob_start(); ?>
 <h1>Saisie d’une tournée</h1>
-
 <?php if (!empty($errors)): ?>
     <div style="color:#b00020">
-        <strong>Erreurs :</strong>
+        <strong>Veuillez corriger les erreurs suivantes :</strong>
         <ul>
             <?php foreach ($errors as $error): ?>
                 <li><?= htmlspecialchars($error) ?></li>
@@ -11,12 +10,10 @@
         </ul>
     </div>
 <?php endif; ?>
-
 <?php if (!empty($success)): ?>
     <p style="color:#167d32"><strong><?= htmlspecialchars($success) ?></strong></p>
 <?php endif; ?>
-
-<form method="post" action="/">
+<form method="post" action="/tournees/nouvelle">
     <p>
         <label for="date_heure_debut">Date et heure de début *</label><br>
         <input id="date_heure_debut" name="date_heure_debut" type="datetime-local" required
@@ -28,7 +25,6 @@
         <input id="date_heure_fin" name="date_heure_fin" type="datetime-local" required
                value="<?= htmlspecialchars($old['date_heure_fin'] ?? '') ?>">
     </p>
-
     <p>
         <label for="recette">Montant de la recette (Ar) *</label><br>
         <input id="recette" name="recette" type="number" min="0" step="0.01" required
@@ -82,7 +78,6 @@
 
     <button type="submit">Enregistrer la tournée</button>
 </form>
-
 <?php
 $content = ob_get_clean();
 include __DIR__ . '/layout.php';
