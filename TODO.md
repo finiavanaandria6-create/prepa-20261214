@@ -23,7 +23,7 @@
 | Étudiant 2 : user Git |ETU004862 |
 | SGBD choisi (MySQL ou PostgreSQL) |MySQL |
 | Lien du dépôt Git |https://github.com/finiavanaandria6-create/prepa-20261214.git|
-| Date de dernière mise à jour | 14/12/2026|
+| Date de dernière mise à jour | 15/12/2026|
 
 ## Avancement global
 
@@ -33,7 +33,7 @@
 | 1. Conception de la base | 5/ 8 |
 | 2. Jeu de données de test | 6 / 6 |
 | 3. Saisie des tournées | 5 / 5 |
-| 4. Requêtes : bénéfices et rentabilité | / 6 |
+| 4. Requêtes : bénéfices et rentabilité | 7 / 7 |
 | 5. Pannes et disponibilité | / 5 |
 | 6. Salaire des livreurs | / 7 |
 | 7. Application web (Flight MVC) | / 7 |
@@ -92,13 +92,13 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | 1. Liste par jour des motos et du livreur correspondant | | À faire | |
-| [ ] | 1.a Colonne « kilomètres effectués » | | À faire | |
-| [ ] | 1.b Colonne « montant recette » | | À faire | |
-| [ ] | 1.c Colonne « montant carburant » | | À faire | |
-| [ ] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | | À faire | |
-| [ ] | 3. Total du montant bénéfice par jour | | À faire | |
-| [ ] | 4. Tournées les plus rentables par jour | | À faire | |
+| [✔] | 1. Liste par jour des motos et du livreur correspondant | Sandaniaina Finiavana | Fait | Requête journalière ajoutée |
+| [✔] | 1.a Colonne « kilomètres effectués » | Orima Mijoro | Fait | Distance aller-retour calculée |
+| [✔] | 1.b Colonne « montant recette » | Orima Mijoro | Fait | Colonne ajoutée dans la requête 1 |
+| [✔] | 1.c Colonne « montant carburant » | Sandaniaina Finiavana | Fait | Colonne ajoutée dans la requête 1 |
+| [✔] | 2. Total du montant bénéfice par moto, avec bénéfice = recette − carburant | Orima Mijoro | Fait | Requête 2 validée |
+| [✔] | 3. Total du montant bénéfice par jour | Sandaniaina Finiavana | Fait | Requête 3 validée |
+| [✔] | 4. Tournées les plus rentables par jour | Orima Mijoro | Fait | Classement par ROW_NUMBER ajouté |
 
 Livrable : fichier `requetes.sql` contenant les requêtes numérotées comme dans le sujet.
 

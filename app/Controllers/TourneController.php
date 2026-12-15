@@ -89,4 +89,38 @@ class TourneController
             'old' => $old,
         ]);
     }
+
+    public function listeJour(): void
+    {
+        $model = new TourneModel(Flight::db());
+        Flight::render('requetes', [
+            'titre' => 'Liste quotidienne des motos et livreurs',
+            'lignes' => $model->listeJour(),
+        ]);
+    }
+    public function beneficeParMoto(): void
+    {
+        $model = new TourneModel(Flight::db());
+        Flight::render('requetes', [
+            'titre' => 'Bénéfice total par moto',
+            'lignes' => $model->beneficeParMoto(),
+        ]);
+    }
+    public function beneficeParJour(): void
+    {
+        $model = new TourneModel(Flight::db());
+        Flight::render('requetes', [
+            'titre' => 'Bénéfice total par jour',
+            'lignes' => $model->beneficeParJour(),
+        ]);
+    }
+
+    public function tourneesRentables(): void
+    {
+        $model = new TourneModel(Flight::db());
+        Flight::render('requetes', [
+            'titre' => 'Tournées les plus rentables par jour',
+            'lignes' => $model->tourneesRentables(),
+        ]);
+    }
 }

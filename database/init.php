@@ -99,7 +99,6 @@ try {
         FOREIGN KEY (moto_id) REFERENCES moto(id),
         UNIQUE KEY uq_salaire_jour (date_calcul, livreur_id, moto_id)
     ) ENGINE=InnoDB');
-
     echo "Base MySQL créée sans données : $database\n";
 } catch (PDOException $exception) {
     fwrite(STDERR, 'Erreur MySQL : ' . $exception->getMessage() . "\n");
